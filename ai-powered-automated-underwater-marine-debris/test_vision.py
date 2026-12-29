@@ -7,7 +7,7 @@ from transformers import Qwen2_5_VLForConditionalGeneration, AutoProcessor
 
 
 # ============================================================
-# SETTINGS
+# SETTINGS 
 # ============================================================
 
 IMAGE_PATH = Path(
