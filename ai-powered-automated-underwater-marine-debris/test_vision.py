@@ -14,8 +14,6 @@ IMAGE_PATH = Path(
     "sample_images/challenging-side-scan-sonar-test.png"
 )
 
-
-
 YOLO_MODEL_PATH = Path("models/best.pt")
 
 QWEN_MODEL = "Qwen/Qwen2.5-VL-3B-Instruct"
